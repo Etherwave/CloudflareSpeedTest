@@ -1,0 +1,1 @@
+(./CloudflareSpeedTest -config config.json &)

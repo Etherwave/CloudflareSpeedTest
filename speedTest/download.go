@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	bufferSize = 1024
+	bufferSize = 1024 * 1024
 )
 
 func getDialContext(ip *net.IPAddr, tcpPort int) func(ctx context.Context, network, address string) (net.Conn, error) {
